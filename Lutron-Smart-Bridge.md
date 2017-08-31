@@ -35,9 +35,9 @@ Most of the above integrations are cloud-to-cloud integrations that require an I
 
 The Lutron lights and Pico remotes use a proprietary [Clear Connect protocol](http://www.lutron.com/TechnicalDocumentLibrary/Clear%20Connect%20Technology%20whitepaper.pdf) from Lutron. The Wink and Staples Connect Hub also support Clear Connect and therefore Pico remotes and Caseta dimmers and switches can be paired with Wink or Staples Connect Hub instead of the Smart Bridge. Devices cannot be paired to more than one Clear Connect hub at the same time.
 
-Clear Connect uses a 431 to 437 MHz MHz radio frequency, the same frequency band used for wireless key fobs for cars and garage door openers. Unlike 2.4 GHz or 5 GHz used by WiFi, the 430 MHz spectrum does not permit continuous transmission so the frequency remains largely clear from interference. The low frequency also helps with transmission through walls or other obstacles and combined with the Clear Connect protocol, has proven to be a reliable transmission protocol.
+Clear Connect uses a 431 to 437 MHz MHz radio frequency, the same frequency band used for wireless key fobs for cars and garage door openers. Unlike 2.4 GHz or 5 GHz used by WiFi, the 430 MHz spectrum does not permit continuous transmission so the frequency remains largely clear from interference. The low frequency also helps with transmission through walls or other obstacles.
 
-As described in the above white paper, Clear Connect uses a hub and spoke model for radio transmissions such that all devices receive the same transmission sent by one central hub rather than a peer-to-peer or mesh network. This helps reduce latency issues with lighting that can cause lights to come on at different latencies after a button press if a mesh network (such as ZigBee or Z-Wave) is being used. A drawback is that the hub can only transmit a certain fixed range (typically 30 ft for Clear Connect) and wired repeaters are required for larger systems.
+As described in the white paper, Clear Connect uses a hub and spoke model for radio transmissions such that all devices receive the same transmission sent by one central hub rather than a peer-to-peer or mesh network. This helps reduce latency issues with lighting that can cause lights to come on at different latencies after a button press if a mesh network (such as ZigBee or Z-Wave) is being used. A drawback is that the hub can only transmit a certain fixed range (typically 30 ft for Clear Connect) and wired repeaters are required for larger systems.
 
 ## Models
 
@@ -49,7 +49,9 @@ Current models (as of 2017) have version 2 in the model number and support Apple
 * Smart Bridge (L-BDG2-WH)
 * Smart Bridge PRO (L-BDGPRO2-WH)
 
-`WH` in Lutron part numbers means white for the color. These devices are only available in white. There appears to be no externally visible differences between first and second versions of the devices apart from packaging that displays the HomeKit branding. Internally, it is likely the version 2 devices have additional hardware and/or software to support HomeKit requirements as part of the mFi program required by Apple for Homekit certification.
+'WH' in Lutron part numbers means white for the color.
+
+There appears to be no externally visible differences between first and second versions of the devices apart from packaging that displays the HomeKit branding. Internally, it is likely the version 2 devices have additional hardware and/or software to support HomeKit requirements as part of the mFi program required by Apple for Homekit certification.
 
 ## PRO vs non-PRO Differences
 
